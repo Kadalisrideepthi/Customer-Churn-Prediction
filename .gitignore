@@ -1,0 +1,17 @@
+# Dataset
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# Old machine learning models
+churn_model_old.pkl
+churn_features_old.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment secrets
+.env

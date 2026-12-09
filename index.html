@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChurnIQ | Customer Churn Analytics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">C</div>
+            <div>
+                <h2>ChurnIQ</h2>
+                <span>Analytics Platform</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#dashboard" class="active">Dashboard</a>
+            <a href="#analytics">Analytics</a>
+            <a href="#prediction">Prediction</a>
+            <a href="#about">About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Machine Learning</p>
+            <span>Customer Intelligence</span>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <div>
+                <p class="welcome">CUSTOMER INTELLIGENCE</p>
+                <h1>Churn Prediction Dashboard</h1>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                ML System Ready
+            </div>
+
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Overview</h2>
+                    <p>Monitor customer retention and churn risk.</p>
+                </div>
+            </div>
+
+
+            <!-- Statistics -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <p>Total Customers</p>
+                    <h3>7,043</h3>
+                    <span class="positive">Customer records</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📉</div>
+                    <p>Churn Rate</p>
+                    <h3>26.5%</h3>
+                    <span class="negative">Customers churned</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⚠️</div>
+                    <p>High Risk</p>
+                    <h3>1,869</h3>
+                    <span class="negative">Requires attention</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <p>Avg. Monthly Charge</p>
+                    <h3>₹64.76</h3>
+                    <span class="positive">Per customer</span>
+                </div>
+
+            </div>
+
+
+            <!-- Analytics -->
+            <div id="analytics" class="analytics-grid">
+
+                <div class="chart-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h3>Customer Churn Analysis</h3>
+                            <p>Distribution of retained and churned customers</p>
+                        </div>
+                    </div>
+
+                    <div class="bar-chart">
+
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span>Retained</span>
+                                <span>73.5%</span>
+                            </div>
+
+                            <div class="bar">
+                                <div class="bar-fill retained"></div>
+                            </div>
+                        </div>
+
+
+                        <div class="bar-item">
+                            <div class="bar-label">
+                                <span>Churned</span>
+                                <span>26.5%</span>
+                            </div>
+
+                            <div class="bar">
+                                <div class="bar-fill churned"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="insight-card">
+
+                    <h3>Key Insight</h3>
+
+                    <div class="insight">
+
+                        <div class="insight-number">01</div>
+
+                        <div>
+                            <h4>Contract Type</h4>
+                            <p>
+                                Customers on month-to-month contracts
+                                generally show higher churn risk.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="insight">
+
+                        <div class="insight-number">02</div>
+
+                        <div>
+                            <h4>Customer Tenure</h4>
+                            <p>
+                                Newer customers require greater attention
+                                for retention.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Prediction -->
+        <section id="prediction-section" class="prediction-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Predict Customer Churn</h2>
+                    <p>Enter customer information to estimate churn risk.</p>
+                </div>
+            </div>
+
+
+            <div class="prediction-card">
+
+                <form id="churnForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="tenure">Customer Tenure</label>
+
+                            <div class="input-wrapper">
+                                <input
+                                    type="number"
+                                    id="tenure"
+                                    placeholder="e.g. 12"
+                                    required
+                                >
+                                <span>months</span>
+                            </div>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="monthlyCharges">Monthly Charges</label>
+
+                            <div class="input-wrapper">
+                                <span>₹</span>
+
+                                <input
+                                    type="number"
+                                    id="monthlyCharges"
+                                    placeholder="e.g. 65"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="contract">Contract Type</label>
+
+                            <select id="contract" required>
+
+                                <option value="">Select contract</option>
+
+                                <option value="monthly">
+                                    Month-to-Month
+                                </option>
+
+                                <option value="yearly">
+                                    One Year
+                                </option>
+
+                                <option value="two-year">
+                                    Two Year
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="supportCalls">
+                                Support Calls
+                            </label>
+
+                            <input
+                                type="number"
+                                id="supportCalls"
+                                placeholder="e.g. 2"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="internetService">
+                                Internet Service
+                            </label>
+
+                            <select id="internetService" required>
+
+                                <option value="">
+                                    Select service
+                                </option>
+
+                                <option value="fiber">
+                                    Fiber Optic
+                                </option>
+
+                                <option value="dsl">
+                                    DSL
+                                </option>
+
+                                <option value="none">
+                                    No Internet
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" class="predict-btn">
+                        <span>Predict Churn Risk</span>
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <!-- Result -->
+
+                <div id="result" class="result">
+
+                    <div class="result-icon">AI</div>
+
+                    <div class="result-content">
+
+                        <span class="result-label">
+                            PREDICTION RESULT
+                        </span>
+
+                        <h3 id="prediction">
+                            Waiting for customer information...
+                        </h3>
+
+                        <p id="predictionDescription">
+                            Enter customer details above to estimate churn risk.
+                        </p>
+
+                        <div class="probability-track">
+                            <div
+                                id="probabilityBar"
+                                class="probability-fill"
+                                style="width: 0%;">
+                            </div>
+                        </div>
+
+                        <p id="probabilityText">
+                            Churn probability will appear here.
+                        </p>
+
+                        <!-- Risk level -->
+                        <div class="risk-details">
+                            <p id="riskLevel">
+                                Risk level: Awaiting prediction
+                            </p>
+                        </div>
+
+                        <!-- Suggested action -->
+                        <div class="suggested-action">
+                            <span class="action-label">SUGGESTED ACTION</span>
+                            <p id="suggestedAction">
+                                Submit customer details to receive a recommendation.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="about-section">
+
+            <div class="about-card">
+
+                <span class="small-title">
+                    ABOUT THE PROJECT
+                </span>
+
+                <h2>
+                    Intelligent Customer Retention
+                </h2>
+
+                <p>
+                    ChurnIQ is a machine learning-based customer churn
+                    prediction system designed to identify customers
+                    who may be at risk of discontinuing a service.
+                    The system analyzes historical customer behaviour
+                    and transaction data to generate churn predictions.
+                </p>
+
+                <div class="tech-list">
+
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+                    <span>Scikit-learn</span>
+                    <span>Pandas</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            <p>
+                ChurnIQ • Customer Churn Prediction System
+            </p>
+
+            <span>
+                Machine Learning Project
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
